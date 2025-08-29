@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teste Vocacional - Psicologia</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>🌸 Descubra sua Área na Psicologia</h1>
+    <p>Responda as perguntas e descubra qual área combina mais com você!</p>
+  </header>
+
+  <main>
+    <section id="quiz">
+      <div class="question-container">
+        <h2 id="question">Pergunta aqui</h2>
+        <div id="options"></div>
+      </div>
+      <button id="nextBtn" class="hidden">Próxima</button>
+    </section>
+
+    <section id="result" class="hidden">
+      <h2>Seu Resultado:</h2>
+      <p id="area"></p>
+      <p id="description"></p>
+      <button onclick="location.reload()">Refazer Teste</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Inspirado na Capricho | Feito com 💖</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #ff9de2, #ffd6d6);
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  padding: 2rem;
+}
+
+header h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.5rem;
+  color: #ff3c78;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #444;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 2rem;
+}
+
+.question-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 10px;
+  background-color: #ff3c78;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ff1a5a;
+}
+
+button.option-btn {
+  display: block;
+  margin: 0.5rem auto;
+  width: 80%;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
